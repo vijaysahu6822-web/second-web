@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumina Luxe | Premium E-Commerce</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              serif: ['Playfair Display', 'serif'],
+            },
+            colors: {
+              primary: '#1a1a1a',
+              secondary: '#f3f4f6',
+              accent: '#4f46e5',
+            }
+          }
+        }
+      }
+    </script>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react-router-dom": "https://esm.sh/react-router-dom@^7.11.0",
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+    "file-saver": "https://esm.sh/file-saver@^2.0.5",
+    "jszip": "https://esm.sh/jszip@^3.10.1"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="bg-gray-50 text-slate-900 antialiased selection:bg-black selection:text-white">
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 py-6 bg-transparent">
+        <!-- Rendered by script.js -->
+    </nav>
+
+    <!-- Cart Sidebar (Overlay) -->
+    <div id="cart-overlay" class="fixed inset-0 z-[60] hidden">
+        <div class="absolute inset-0 bg-black/30 backdrop-blur-sm" id="close-cart-bg"></div>
+        <div id="cart-sidebar" class="absolute inset-y-0 right-0 w-full max-w-md bg-white shadow-xl flex flex-col transform translate-x-full transition-transform duration-300">
+            <!-- Rendered by script.js -->
+        </div>
+    </div>
+
+    <!-- Main Content Area -->
+    <main id="app-content" class="min-h-screen">
+        <!-- Content dynamically injected here -->
+    </main>
+
+    <!-- Footer -->
+    <footer id="footer" class="bg-white border-t border-gray-100 pt-16 pb-8">
+        <!-- Static Footer Content -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div class="space-y-4">
+                    <h3 class="text-xl font-serif font-bold text-gray-900">Lumina Luxe.</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">
+                        Curating premium essentials for a modern lifestyle. Quality, sustainability, and design in every detail.
+                    </p>
+                    <div class="flex space-x-4 text-gray-400">
+                        <i data-lucide="instagram" class="w-5 h-5 cursor-pointer hover:text-black transition-colors"></i>
+                        <i data-lucide="twitter" class="w-5 h-5 cursor-pointer hover:text-black transition-colors"></i>
+                        <i data-lucide="facebook" class="w-5 h-5 cursor-pointer hover:text-black transition-colors"></i>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-gray-900 mb-4">Shop</h4>
+                    <ul class="space-y-2 text-sm text-gray-500">
+                        <li><a href="#/products" class="hover:text-black transition-colors">All Products</a></li>
+                        <li><a href="#/products" class="hover:text-black transition-colors">New Arrivals</a></li>
+                        <li><a href="#/products" class="hover:text-black transition-colors">Best Sellers</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-gray-900 mb-4">Support</h4>
+                    <ul class="space-y-2 text-sm text-gray-500">
+                        <li><a href="#/contact" class="hover:text-black transition-colors">Contact Us</a></li>
+                        <li><a href="#" class="hover:text-black transition-colors">FAQs</a></li>
+                        <li><a href="#" class="hover:text-black transition-colors">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-gray-900 mb-4">Newsletter</h4>
+                    <p class="text-sm text-gray-500 mb-4">Subscribe for exclusive deals.</p>
+                    <div class="relative">
+                        <input type="email" placeholder="Email" class="w-full bg-gray-50 border border-gray-200 px-4 py-2 text-sm focus:outline-none focus:border-black rounded-none">
+                        <button class="absolute right-2 top-1/2 -translate-y-1/2 text-gray-400 hover:text-black">
+                            <i data-lucide="mail" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-100 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-gray-400">
+                <p>&copy; 2024 Lumina Luxe. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
